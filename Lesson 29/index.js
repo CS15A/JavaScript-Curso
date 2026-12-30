@@ -9,7 +9,7 @@ function rollDice() {
     for(let i = 0; i < numOfDice; i++) {
         const value = Math.floor(Math.random() * 6) + 1;
         values.push(value);
-        images.push('<img src="images/${value}.png alt=Dice ${value}">');
+        images.push(`<img src="images/face${value}.png" alt="Dice ${value}">`);
     }
 
     diceResult.textContent = `dice: ${values.join(', ')}`;
